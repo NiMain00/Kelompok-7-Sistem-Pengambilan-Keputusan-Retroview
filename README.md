@@ -7,6 +7,14 @@ Pengguna menentukan genre, rentang tahun, dan prioritas kriteria; sistem
 menyaring kandidat lalu merangkingnya dengan **AHP–TOPSIS** memakai empat
 kriteria hasil eksperimen `Eksperimen SPK Kelompok 7.ipynb`.
 
+## Anggota Kelompok 7
+
+| No | Nama |
+|---:|---|
+| 1 | Ahmad Fawsi Karim |
+| 2 | Adam Badillah Anwar |
+| 3 | Nur Ilhamsyah. B |
+
 ## Teknologi
 
 - **Frontend:** React 19, Vite 8, Tailwind CSS 4, React Router.
