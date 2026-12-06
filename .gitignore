@@ -1,0 +1,19 @@
+# Data mentah MovieLens — terlalu besar untuk repository
+/ratings.csv
+/tags.csv
+/movies.csv
+/links.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+Sistem/frontend/node_modules/
+
+# Berkas sistem
+.DS_Store
+Thumbs.db
