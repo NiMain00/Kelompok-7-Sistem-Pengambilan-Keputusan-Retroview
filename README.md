@@ -1,6 +1,6 @@
 # Retroview — Sistem Pengambilan Keputusan Pemilihan Film (AHP–TOPSIS)
 
-**Live demo:** <https://retro-view.vercel.app/>
+**Live Website:** <https://retro-view.vercel.app/>
 
 Proyek Kelompok 7: website sistem pendukung keputusan untuk memilih film klasik.
 Pengguna menentukan genre, rentang tahun, dan prioritas kriteria; sistem
